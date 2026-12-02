@@ -33,7 +33,7 @@ def check_condition(n,chess_box,col,row):
     return True
 ret=[]
 def n_quuens(chess_box,n,cols):
-    if cols==n:
+    if cols==n-1:
         ret.append(copy.deepcopy(chess_box))        
         return 
     for row in range(n):
