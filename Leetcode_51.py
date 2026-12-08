@@ -2,7 +2,6 @@ import copy
 chess_box=[['*' for i in range(4)] for i in range(4)]
 def check_condition(n,chess_box,col,row):
     # check left_side
-
     cols=col-1
     while cols>=0:
         if chess_box[row][cols]=='q':
@@ -20,7 +19,6 @@ def check_condition(n,chess_box,col,row):
             u_row-=1
             u_cols-=1
 
-    
     # check_lower_diagonal
     new_row=row+1
     new_cols=col-1
@@ -32,7 +30,7 @@ def check_condition(n,chess_box,col,row):
             new_row+=1
     return True
 ret=[]
-def n_quuens(chess_box,n,cols):
+def n_quuens(chess_box,n,cols=0):
     if cols==n:
         ret.append(copy.deepcopy(chess_box))        
         return 
@@ -46,8 +44,10 @@ print(n_quuens(chess_box,4,0,))
 for board in ret:
     for r in board:
         print(' '.join(r))
+
         print()
-    print('--------')
+    print('---------')
+    print()
 
 
 
