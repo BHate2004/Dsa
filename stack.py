@@ -26,9 +26,9 @@ class stack:
         current_node=self.head
         result=''
         while current_node!=None:
-            result+=str(current_node.value)+'-->'
+            result+=str(current_node.value)
             current_node=current_node.next
-        return result[:-3]
+        return result
     def pop(self):
         if self.head==None:
             return 'Empty stack'
