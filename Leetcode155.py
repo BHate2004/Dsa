@@ -1,4 +1,4 @@
-from stack import stack
+
 class node:
     def __init__(self,value):
         self.value=value
@@ -31,7 +31,7 @@ class stack:
         self.top=self.head
         self.num+=1
 
-    def deque(self):
+    def pop(self):
         if self.head==None:
             return 'empty'
         if self.num==1:
@@ -46,25 +46,30 @@ class stack:
         self.minimum=self.head.min
         self.num-=1
 
+    def get_min(self):
+        return self.minimum
 
 
 
 
 
 
-s=stack()
-s.push(3)
-s.push(100)
-s.push(50)
-s.push(8)
+if __name__=='__main__':
+    s=stack()
+
+    s.push(3)
+    s.push(0)
+    s.push(100)
+    s.push(50)
+    s.push(8)
 
 
-s.deque()
-s.deque()
+    s.pop()
+    s.pop()
+    s.pop()
+    s.pop()
 
 
-print(s.num)
-print(s.minimum)
-print(s.top.value)
+    print(s.get_min())
 
 
