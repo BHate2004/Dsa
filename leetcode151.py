@@ -4,5 +4,5 @@ def reverse_word_in_string(word):
     for words in word:
         s.push(words)
     return s
-print(reverse_word_in_string('prabhat'))
+print(reverse_word_in_string('hello world'))
 
