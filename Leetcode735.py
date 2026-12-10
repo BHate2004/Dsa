@@ -1,5 +1,5 @@
 from stack import stack
-nums=[5, 10, -5]
+nums=[5, 10, -10]
 s=stack()
 count=0
 for vals in nums:
@@ -8,7 +8,7 @@ for vals in nums:
         continue
     elif s.head.value>=0 and vals<0:
         if s.head.value<abs(vals):
-            while not s.is_empty() and abs(vals)>=s.head.value :
+            while not s.is_empty() and abs(vals)>s.head.value :
                 s.pop()
             if s.is_empty():
                 s.push(vals)
@@ -17,6 +17,8 @@ for vals in nums:
                 if abs(vals)==s.head.value:
                     s.pop()
                     continue
+        elif s.head.value==abs(vals):
+            s.pop()
     else:
         s.push(vals)
     
