@@ -1,4 +1,4 @@
-nums=[1,1,1,0,0,0,1,1,1,1,0]
+nums=[1,1,0,0,0,0,1,1,1,1,0,1,1]
 
 def max_consecutive_ones(nums,l,r):
     zeros=0
