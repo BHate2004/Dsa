@@ -24,7 +24,7 @@ def find_middle(ll):
         return 'empty list'
     count=0
     current=ll.head
-    while count!=find_len(ll)//2:
+    while count!=find_len(ll)//2-1:
         count+=1
         current=current.next
     return current.value
