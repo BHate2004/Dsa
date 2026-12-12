@@ -1,4 +1,4 @@
-string='bbbbb'
+string='pwwkew'
 hash_map={}
 left=0
 right=0
@@ -10,7 +10,7 @@ while right<len(string):
         min+=1
         right+=1
     # if duplicate in the right side 
-    elif string[right] in hash_map and right>hash_map[string[right]]:
+    elif string[right] in hash_map and hash_map[string[right]]>=left:
         if mini<min:
             mini=min
            
