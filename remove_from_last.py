@@ -6,6 +6,7 @@ ll.append_(40)
 ll.append_(50)
 ll.append_(60)
 
+
 def _find_len(ll):
     current=ll.head
     count=0
@@ -19,14 +20,14 @@ def remove_form_last(ll,index):
     currrent=ll.head
     if not 0<=index<_find_len(ll):
         return 'out of index'
-    
-    if pos==0:
-        ll.head=ll.head.next
-        return ll
+    else:
+        if pos==0:
+            ll.head=ll.head.next
+            return ll
     while not count==pos-1:
         count+=1
         currrent=currrent.next
     currrent.next=currrent.next.next
     return ll
-print(remove_form_last(ll,3))
+print(remove_form_last(ll,4))
     
