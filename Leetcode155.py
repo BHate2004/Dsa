@@ -40,7 +40,7 @@ class stack:
             self.top==None
             self.num-=1
             return
-        next_node=self.head.next
+        next_node=self.head.next 
         self.head=next_node
         self.top=self.head
         self.minimum=self.head.min
@@ -54,22 +54,22 @@ class stack:
 
 
 
-if __name__=='__main__':
-    s=stack()
+# if __name__=='__main__':
+#     s=stack()
 
-    s.push(3)
-    s.push(0)
-    s.push(100)
-    s.push(50)
-    s.push(8)
-
-
-    s.pop()
-    s.pop()
-    s.pop()
-    s.pop()
+#     s.push(3)
+#     s.push(0)
+#     s.push(100)
+#     s.push(50)
+#     s.push(8)
 
 
-    print(s.get_min())
+#     s.pop()
+#     s.pop()
+#     s.pop()
+#     s.pop()
+
+
+#     print(s.get_min())
 
 
