@@ -40,19 +40,19 @@ class Binary_tree:
         self.preorder(root.left)
         self.preorder(root.right)
 
-    def inorder(self,root):
-        if root is None:
-            return 
-        self.inorder(root.left)
-        print(root.data)
-        self.inorder(root.right)
+    
     def postorder(self,root):
         if node is None:
             return 
         self.postorder(root.left)
         self.postorder(root.right)
         print(root.data)
-        
+    def inorder(self,root):
+        if root is None:
+            return 
+        self.inorder(root.left)
+        print(root.data)
+        self.inorder(root.right) 
 b=Binary_tree()
 b._add_node(100)
 
@@ -64,4 +64,4 @@ b._add_node(10)
 b._add_node(4)
 b._add_node(250)
 b._add_node(550)
-b.postorder(b.top_node)
+b.inorder(b.top_node)
