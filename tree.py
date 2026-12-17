@@ -46,7 +46,13 @@ class Binary_tree:
         self.inorder(root.left)
         print(root.data)
         self.inorder(root.right)
-    
+    def postorder(self,root):
+        if node is None:
+            return 
+        self.postorder(root.left)
+        self.postorder(root.right)
+        print(root.data)
+        
 b=Binary_tree()
 b._add_node(100)
 
