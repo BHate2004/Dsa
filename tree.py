@@ -33,14 +33,20 @@ class Binary_tree:
             else:
                 self._assign_node(root_node.right,data)
 
-    def inOrderTraversal(self,node):
-        if node is None:
+    def preorder(self,root):
+        if root is None:
             return
+        print(root.data)
+        self.preorder(root.left)
+        self.preorder(root.right)
 
-        self.inOrderTraversal(node.left)   
-        print(node.data, end=", ")    
-        self.inOrderTraversal(node.right)  
-            
+    def inorder(self,root):
+        if root is None:
+            return 
+        self.inorder(root.left)
+        print(root.data)
+        self.inorder(root.right)
+    
 b=Binary_tree()
 b._add_node(100)
 
@@ -52,4 +58,4 @@ b._add_node(10)
 b._add_node(4)
 b._add_node(250)
 b._add_node(550)
-b.inOrderTraversal(b.top_node)
+b.inorder(b.top_node)
