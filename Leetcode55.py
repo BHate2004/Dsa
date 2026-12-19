@@ -1,9 +1,11 @@
-nums=[2,3,0,1,4]
+nums = [2, 0, 2, 0, 1]
 def jump_game(nums):
     max_index=0
     for i in range(len(nums)):
-        if i>max_index:
-            return False
         max_index=max(max_index,i+nums[i])
+
+        if  max_index<=len(nums)-1 and nums[max_index]==0 :
+            return False
+        
     return True
 print(jump_game(nums))
