@@ -10,4 +10,3 @@ def reverse_arr(num):
         right-=1
     return num
 print(reverse_arr([2,4,6,70,7]))
-[5,7,3,8,9]
