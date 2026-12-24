@@ -18,7 +18,11 @@ def maxt_path_sum(rott_node):
         return 0
 
     left=maxt_path_sum(rott_node.left)
+    if left<0:
+        return 0
     right=maxt_path_sum(rott_node.right)
+    if right<0:
+        return 0
     max_path=max(max_path,left+right+rott_node.data)       
     return rott_node.data+max(left,right) 
 maxt_path_sum(b.top_node)

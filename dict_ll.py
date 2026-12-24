@@ -174,5 +174,5 @@ d.put('mai',337)
 d.put('bhat',72)
 d.put('mara',72222)
 
-print(d._del('mainali'))
-print(d.size)
+# print(d._del('mainali'))
+print(d)

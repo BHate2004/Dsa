@@ -8,6 +8,7 @@ class Linked_list:
         self.head=None
         self.num=0
         self.num=0
+
     def append_(self,value):
         new_node=node(value)
         if self.head==None:
@@ -64,6 +65,7 @@ class Linked_list:
     
     def __len__(self):
         return self.num
+
     def clear_(self):
         self.head.next=None
         self.head=None
@@ -118,6 +120,7 @@ class Linked_list:
                 return current_node.value
             current_node=current_node.next
         return 'not found'
+
     def _reverse(self):
         prev=None
         current_node=self.head
@@ -127,6 +130,7 @@ class Linked_list:
             prev=current_node 
             current_node=next_node 
         self.head=prev
+
     def reverse(self,node):
         if node is None:
             return 
@@ -150,12 +154,14 @@ class Linked_list:
         none_node.next=None
         
 
-l=Linked_list()
-l.append_(1)
-l.append_(2)
-l.append_(3)
-l.append_(4)
-l.rev_ll()
-print(l)
+# if __name__=='__main__':
+#     l=Linked_list()
+#     l.append_(1)
+#     l.append_(2)
+#     l.append_(3)
+#     l.append_(4)
+#     l.del_value(3)
+#     l.rev_ll()
+#     print(l)
 
 

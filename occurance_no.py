@@ -27,4 +27,4 @@ def find_occur(nums,target):
     if low==-1 or nums[low]!=target:
         return f'No occurance of {target}'
     return f'target:{target} occurance-->{up+1-low}'
-print(find_occur(nums,5))
+print(find_occur(nums,9))

@@ -87,7 +87,7 @@ d.put('prabaht',25)
 d.put('mandira','mainali')
 
 
-print(d.find_value(None))
+# print(d.find_value(None))
 # print(d._delete('khate'))
 d.display_all()
 

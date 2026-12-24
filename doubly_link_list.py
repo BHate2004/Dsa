@@ -146,20 +146,21 @@ class double_linklist:
             
 
 
-ll = double_linklist()
+# if __name__=='__main__':
+#     ll = double_linklist()
 
 
-ll.append(0)
-ll.append(2)
-ll.append(3)
-ll.append(2)
-ll.append(4)
-ll._insert(2)
+#     ll.append(0)
+#     ll.append(2)
+#     ll.append(3)
+#     ll.append(2)
+#     ll.append(4)
+#     ll._insert(2)
 
 
-print(ll.n)
-ll._del_val(2)
-print(ll)
-ll._reverse_()
-print(ll)
+#     print(ll.n)
+#     ll._del_val(2)
+#     print(ll)
+#     ll._reverse_()
+#     print(ll)
 

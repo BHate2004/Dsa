@@ -7,5 +7,5 @@ def sub_seq(nums,index,subsets=[]):
     sub_seq(nums,index=index+1,subsets=subsets)
     subsets.pop()
     sub_seq(nums,index=index+1,subsets=subsets)
-sub_seq([1,2,3],0)
+sub_seq([1,1,1,2,2],0)
 print(len(result))

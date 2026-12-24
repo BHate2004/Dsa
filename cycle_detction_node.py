@@ -27,7 +27,7 @@ if __name__ == '__main__':
     n7.next = n8
     n8.next = n9
 
-    n9.next = n3
+    # n9.next = n3
 def cyclde_detection_node(ll):
     s=ll.head
     f=ll.head

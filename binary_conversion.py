@@ -7,4 +7,4 @@ def convert_binary(nums):
             result+='0'
         nums=nums//2
     return result[::-1]
-print(convert_binary(9))
+print(convert_binary(13))

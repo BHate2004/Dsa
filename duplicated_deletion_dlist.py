@@ -1,11 +1,6 @@
 from doubly_link_list import double_linklist,_node
 ll=double_linklist()
 ll.append(1)
-ll.append(2)
-ll.append(2)
-ll.append(2)
-ll.append(3)
-ll.append(4)
 
 
 
